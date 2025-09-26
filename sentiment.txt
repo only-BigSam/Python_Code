@@ -1,0 +1,1 @@
+<bound method StringVar.get of <tkinter.StringVar object at 0x0000022B7A196A50>>
