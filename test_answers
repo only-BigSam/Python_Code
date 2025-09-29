@@ -1,0 +1,23 @@
+1. b
+2. c
+3. c
+4. b
+5. d
+6. a
+7. b
+8. a
+9. a
+10. a
+
+PART II
+1a. First the print styatement at line 6 of the code is meant to be indented under the if statement in line 5.
+1b. The rsvp status(dictionary) that sarah provided didn't cover all the guests.
+    To resolve; create a key of the ommited name(Charlie) and add his response as the value.
+
+2a.No such file pre-exists on a user pc so it cannot be read
+    To resolve; use ...file = open("settings.txt", "x")... to open the file in that folder
+    Then ...with open("settings.txt", "r") as f:... to open the file
+    And finally ...content = f.read()... (indented under the previous line) to read the file
+
+PART III
+Digital Library: 
